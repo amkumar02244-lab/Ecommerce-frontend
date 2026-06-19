@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FAF9F6; /* Warm Linen background */
+    color: #1D1D1D; /* Velvet Charcoal text */
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-serif-luxury {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+/* Custom premium design tokens */
+.bg-cream {
+  background-color: #FAF9F6;
+}
+
+.bg-champagne {
+  background-color: #F4E3D7;
+}
+
+.text-gold-rose {
+  color: #D4AF37; /* Warm Gold */
+}
+
+.bg-gold-rose {
+  background-color: #D4AF37;
+}
+
+.border-gold-rose {
+  border-color: #D4AF37;
+}
+
+/* Smooth transitons */
+.transition-luxury {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
